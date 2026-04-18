@@ -1,0 +1,19 @@
+{
+  "name": "conductor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-Agent Orchestration System",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "db:push": "pnpm --filter @conductor/server db:push",
+    "db:generate": "pnpm --filter @conductor/server db:generate",
+    "db:migrate": "pnpm --filter @conductor/server db:migrate"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
